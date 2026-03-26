@@ -1,0 +1,4 @@
+﻿equipment_id,equipment_type_id,equipment_type_name,quantity_available,current_location_id,home_base_id,ready_status,last_maintenance_ts,compatible_incident_types_json,assigned_request_id
+EQ001,insulation_tester,Измеритель сопротивления изоляции,2,LOC_001,BASE_NORTH,ready,2026-03-15 09:00:00,"[""power_outage"", ""transformer_fault"", ""cable_damage""]",
+EQ002,welding_unit,Сварочный агрегат,1,LOC_015,BASE_SOUTH,ready,2026-03-10 11:30:00,"[""pipe_burst"", ""metal_damage""]",
+EQ003,gas_analyzer,Газоанализатор,1,LOC_015,BASE_SOUTH,maintenance_due,2025-12-20 08:15:00,"[""gas_leak"", ""hazardous_air""]",

@@ -1,0 +1,4 @@
+﻿context_id,snapshot_ts,location_id,weather_condition,temperature_c,wind_speed_mps,precipitation_mm_h,road_condition,traffic_index,daypart,season,travel_time_multiplier,risk_level
+CTX20260320_10_NORTH,2026-03-20 10:00:00,LOC_101,snow,-2,7.0,1.8,heavy_traffic,8,day,spring,1.35,high
+CTX20260320_10_SOUTH,2026-03-20 10:00:00,LOC_202,cloudy,1,4.0,0.0,moderate_traffic,5,day,spring,1.15,medium
+CTX20260320_10_SOUTH,2026-03-20 10:00:00,LOC_203,cloudy,1,4.0,0.0,moderate_traffic,5,day,spring,1.15,medium
